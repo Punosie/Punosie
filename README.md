@@ -32,6 +32,13 @@ B2B ordering for bakeries. Clients order for all their branches at once, and eac
 
 <br>
 
+<a href="https://dhanmantri-app.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dhanmantri-dark.webp"><img src="assets/dhanmantri-light.webp" width="100%" alt="DhanMantri: the whole market on one screen"></picture></a>
+
+The NIFTY 50 at a glance: a daily heatmap, charts back to 2000, stock comparison and a practice portfolio.<br>
+**[Try it](https://dhanmantri-app.vercel.app)** &nbsp;·&nbsp; **[Code](https://github.com/Punosie/DhanMantri)**
+
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Punosie/Punosie/output/github-contribution-grid-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Punosie/Punosie/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph">
