@@ -24,7 +24,7 @@ I like taking a messy, manual process and turning it into something that quietly
 </p>
 
 <p align="center">
-  <b>SK Stat</b>: <a href="https://sk-stat.vercel.app">Live</a>
+  <b>SK Stat</b>: <a href="https://sk-stat.vercel.app">Live</a> · <a href="https://github.com/Punosie/sk-stat">Code</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <b>Kneadly</b>: <a href="https://wiseknead.vercel.app/login">Live</a> · <a href="https://github.com/Punosie/kneadly">Code</a> · <a href="https://drive.google.com/file/d/1PNNhWQklmeVfeJxbS0yw6teRHz2OKIaU/view">Demo video</a>
 </p>
