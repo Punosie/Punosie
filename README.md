@@ -39,6 +39,13 @@ The NIFTY 50 at a glance: a daily heatmap, charts back to 2000, stock comparison
 
 <br>
 
+<a href="https://weightmate.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/weightmate-dark.webp"><img src="assets/weightmate-light.webp" width="100%" alt="WeightMate: family and friends, one goal together"></picture></a>
+
+A weight tracker you share with family and friends: a trend line that ignores daily ups and downs, shared goals, and you choose what each group sees.<br>
+**[Try it](https://weightmate.vercel.app)** &nbsp;·&nbsp; **[Code](https://github.com/Punosie/WeightMate)**
+
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Punosie/Punosie/output/github-contribution-grid-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Punosie/Punosie/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph">
