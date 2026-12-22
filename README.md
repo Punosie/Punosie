@@ -18,16 +18,17 @@ I like taking a messy, manual process and turning it into something that quietly
 
 ### Things I've built
 
-<p align="center">
-  <a href="https://sk-stat.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sk-stat-dark.svg"><img src="assets/sk-stat-light.svg" width="410" alt="SK Stat: free statistics for agricultural research, checked against R, statsmodels and SciPy. 48 analyses. Built with Shashank."></picture></a>
-  <a href="https://wiseknead.vercel.app/login"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kneadly-dark.svg"><img src="assets/kneadly-light.svg" width="410" alt="Kneadly: one order sheet for every branch, with a purchase order and GST invoice for each."></picture></a>
-</p>
+<a href="https://sk-stat.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sk-stat-dark.webp"><img src="assets/sk-stat-light.webp" width="100%" alt="SK Stat: from raw field data to thesis-ready tables"></picture></a>
 
-<p align="center">
-  <b>SK Stat</b>: <a href="https://sk-stat.vercel.app">Live</a> · <a href="https://github.com/Punosie/sk-stat">Code</a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Kneadly</b>: <a href="https://wiseknead.vercel.app/login">Live</a> · <a href="https://github.com/Punosie/kneadly">Code</a> · <a href="https://drive.google.com/file/d/1PNNhWQklmeVfeJxbS0yw6teRHz2OKIaU/view">Demo video</a>
-</p>
+Free statistics for agricultural research: 48 analyses, checked against R, statsmodels and SciPy. Built with Shashank.<br>
+**[Try it](https://sk-stat.vercel.app)** &nbsp;·&nbsp; **[Code](https://github.com/Punosie/sk-stat)**
+
+<br>
+
+<a href="https://wiseknead.vercel.app/login"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kneadly-dark.webp"><img src="assets/kneadly-light.webp" width="100%" alt="Kneadly: one order sheet for every bakery branch"></picture></a>
+
+B2B ordering for bakeries. Clients order for all their branches at once, and each branch gets its own purchase order and GST invoice.<br>
+**[Watch the demo](https://drive.google.com/file/d/1PNNhWQklmeVfeJxbS0yw6teRHz2OKIaU/view)** &nbsp;·&nbsp; **[Live](https://wiseknead.vercel.app/login)** &nbsp;·&nbsp; **[Code](https://github.com/Punosie/kneadly)**
 
 <br>
 
