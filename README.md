@@ -20,7 +20,7 @@ I like taking a messy, manual process and turning it into something that quietly
 
 <a href="https://sk-stat.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sk-stat-dark.webp"><img src="assets/sk-stat-light.webp" width="100%" alt="SK Stat: from raw field data to thesis-ready tables"></picture></a>
 
-Free statistics for agricultural research: 48 analyses, checked against R, statsmodels and SciPy. Built with Shashank.<br>
+Free statistics for agricultural research: 55 analyses, checked against R, statsmodels and SciPy. Built with Shashank.<br>
 **[Try it](https://sk-stat.vercel.app)** &nbsp;·&nbsp; **[Code](https://github.com/Punosie/sk-stat)**
 
 <br>
